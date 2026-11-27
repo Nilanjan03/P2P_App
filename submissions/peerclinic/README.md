@@ -19,6 +19,7 @@ PeerClinic is a zero-dependency full-stack **Node.js + WebSocket + WebRTC** hosp
 - **Live HTTPS Server Tunnel (for Phones & Remote WebRTC):** `https://593b7fffde5f9f.app.lhr.life` *(rotates per session when `tunnel_watch.mjs` restarts)*
 - **Local Host Control Center:** `http://localhost:8080/`
 - **Local Patient Portal Preview:** `http://localhost:8080/?patient=1`
+- **Local Doctor Portal Preview:** "https://nilanjan03.github.io/PeerClinic/?doctor_room=doc_ortho"
 
 ### Overview & Usage
 
